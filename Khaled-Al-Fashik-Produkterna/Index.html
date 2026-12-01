@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="sv">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Nordic PC Parts</title>
+        <link rel="stylesheet" href="CSS/style.css">
+    </head>
+    <body>
+        <!-- Header (Navigation) -->
+        <header class="header-container">
+            <!-- Logo & Företagsnamn -->
+            <div class="logo-box">
+                <img src="img/logo_bild.png" alt="Nordic PC Logo" class="logo-img">
+                <a href="index.html" class="logo-text"><span>Nordic PC</span></a>
+            </div>
+
+            <!-- Navigation -->
+            <nav class="nav-bar">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="active">Hem</a></li>
+                    <li class="dropdown">
+                        <a href="products.html" class="dropdown-trigger">Produkter ▾</a>
+                        <!-- Undermenyn (Dropdown) -->
+                        <ul class="dropdown-menu">
+                            <li><a href="products.html#gpu">Grafikkort</a></li>
+                            <li><a href="products.html#cpu">Processorer</a></li>
+                            <li><a href="products.html#ram">Lagring</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="about.html">Om oss</a></li>
+                    <li><a href="contacts.html">Kontakt</a></li>
+                </ul>
+            </nav>
+        </header>
+        <div class="main-content">
+            <!-- HERO-SEKTION -->
+            <section class="hero-container">
+                <div class="hero-content">
+                    <h1 class="hero-title">BYGG DIN DRÖMDATOR</h1>
+                    <p class="hero-subtitle">Högpresterande komponenter för gaming och produktivitet</p>
+                    <a href="products.html" class="button-call-action">[ Utforska Produkter ]</a>
+                </div>
+            </section>
+
+            <!-- UTVALDA PRODUKTER -->
+            <main class="products-section">
+                <h2 class="section-title">Utvalda Produkter</h2>
+
+                <div class="products-container">
+                    <!-- Produkt 1 (GPU) -->
+                    <a href="products.html#gpu" class="product-item">
+                        <div>
+                            <img src="img/gpu_bild.png" alt="RX 9060 XT Sapphire Nitro+" class="product-img">
+                            <h3 class="product-name">RX 9060 XT Sapphire Nitro+</h3>
+                            <span class="product-price">8 999 kr</span>
+                        </div>
+                    </a>
+
+                    <!-- Produkt 2 (CPU) -->
+                    <a href="products.html#cpu" class="product-item">
+                        <div>
+                            <img src="img/cpu_bild.png" alt="Ryzen 7 7800X3D" class="product-img">
+                            <h3 class="product-name">Ryzen 7 7800X3D</h3>
+                            <span class="product-price">3 499 kr</span>
+                        </div>
+                    </a>
+
+                    <!-- Produkt 3 (RAM) -->
+                    <a href="products.html#ram" class="product-item">
+                        <div>
+                            <img src="img/ram_bild.png" alt="Corsair Vengeance DDR5 16GB (2x8GB)" class="product-img">
+                            <h3 class="product-name">Corsair Vengeance DDR5 16GB (2x8GB)</h3>
+                            <span class="product-price">6 699 kr</span>
+                        </div>
+                    </a>
+                </div>
+            </main>
+        </div>
+
+        <!-- FOOTER -->
+        <footer class="footer-container">
+            <a href="documentation.html" class="footer-link">Dokumentation</a>
+            <p class="footer-copyright">© 2026 Nordic PC Parts</p>
+        </footer>
+    </body>
+</html>

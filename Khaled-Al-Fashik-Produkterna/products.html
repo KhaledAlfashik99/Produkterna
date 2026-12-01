@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="sv">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewpoint" content="width=device-width, initial-scale=1.0">
+        <title>Produkter - Nordic PC Parts</title>
+        <link rel="stylesheet" href="CSS\style.css">
+    </head>
+    <body>
+        <!-- HEADER -->
+        <header class="header-container">
+            <div class="logo-box">
+                <img src="img/logo_bild.png" alt="Nordic PC Logo" class="logo-img">
+                <a href="index.html" class="logo-text"><span>Nordic PC</span></a>
+            </div>
+
+            <nav class="nav-bar">
+                <ul class="nav-list">
+                    <li><a href="Index.html">Hem</a></li>
+                    <li class="dropdown">
+                        <a href="products.html" class="=active dropdown-trigger">Produkter ▾</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="products.html#gpu">Grafikkort</a></li>
+                            <li><a href="products.html#cpu">Processorer</a></li>
+                            <li><a href="products.html#ram">Lagring</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="about.html">Om oss</a></li>
+                    <li><a href="contacts.html">Kontakt</a></li>
+                </ul>
+            </nav>
+
+            <!-- Kundvagnsikon -->
+            <div class="cart-box">
+                <a href="#" class="cart-link">🛒 Kundvagn <span id="cart-count">0</span></a>
+            </div>
+        </header>
+
+        <div class="main-content">
+            <!-- BILDSPEL -->
+            <section class="slideshow-container">
+                <div class="slide active-slide">
+                    <div class="slide-text">
+                        <span class="slide-tag">MÅNADENS ERBJUDANDE</span>
+                        <h2 id="slide-title">RX 9060 XT Sapphire Nitro+</h2>
+                        <p id="slide-price">8 999 kr</p>
+                        <a href="#gpu" class="button-call-action">[ Utforska Erbjudande ]</a>
+                    </div>
+                    <div class="slide-img-box">
+                        <img src="img/gpu_bild.png" alt="Kampanjprodukt" id="slide-img">
+                    </div>
+                </div>
+                <!-- Pilknappar för bildspelet -->
+                <button class="slide-btn prev-btn" onclick="changeSlide(-1)">❮</button>
+                <button class="slide-btn next-btn" onclick="changeSlide(1)">❯</button>
+            </section>
+
+             <!-- GRAFIKKORT -->
+            <section id="gpu" class="products-section">
+                <h2 class="category-title">Grafikkort</h2>
+                <div class="products-grid">
+                    <div class="product-item">
+                        <img src="img/RX9070XT_bild.png" alt="RX 9070 XT XFX Mercury" class="product-img">
+                        <h3 class="product-name">RX 9070 XT XFX Mercury</h3>
+                        <span class="product-price">11 999 kr</span>
+                        <button class="btn-add-to-cart">Lägg i kundvagn</button>
+                    </div>
+                    <div class="product-item">
+                        <img src="img/gpu_bild.png" alt="RX 9060 XT Sapphire Nitro+" class="product-img">
+                        <h3 class="product-name">RX 9060 XT Sapphire Nitro+</h3>
+                        <span class="product-price">8 999 kr</span>
+                        <button class="btn-add-to-cart">Lägg i kundvagn</button>
+                    </div>
+                    <div class="product-item">
+                        <img src="img/RX7600_bild.png" alt="RX 7600 Gigabyte" class="product-img">
+                        <h3 class="product-name">RX 7600 Gigabyte GAMING</h3>
+                        <span class="product-price">5 299 kr</span>
+                        <button class="btn-add-to-cart">Lägg i kundvagn</button>
+                    </div>
+                    <div class="product-item">
+                        <img src="img/RTX5080_bild.png" alt="RTX 5080 ASUS TUF" class="product-img">
+                        <h3 class="product-name">RTX 5080 ASUS TUF</h3>
+                        <span class="product-price">22 990 kr</span>
+                        <button class="btn-add-to-cart">Lägg i kundvagn</button>
+                    </div>
+                    <div class="product-item">
+                        <img src="img/RTX5070_bild.png" alt="RTX 5070 MSI GAMING TRIO" class="product-img">
+                        <h3 class="product-name">RTX 5070 MSI GAMING TRIO</h3>
+                        <span class="product-price">11 399 kr</span>
+                        <button class="btn-add-to-cart">Lägg i kundvagn</button>
+                    </div>
+                    <div class="product-item">
+                        <img src="img/RTX5060_bild.png" alt="RTX 5060 Gigabyte GAMING" class="product-img">
+                        <h3 class="product-name">RTX 5060 Gigabyte GAMING</h3>
+                        <span class="product-price">6 299 kr</span>
+                        <button class="btn-add-to-cart">Lägg i kundvagn</button>
+                    </div>
+                    <div class="product-item">
+                        <img src="img/B580_bild.png" alt="Intel Arc B580" class="product-img">
+                        <h3 class="product-name">Intel Arc B580</h3>
+                        <span class="product-price">6 299 kr</span>
+                        <button class="btn-add-to-cart">Lägg i kundvagn</button>
+                    </div>
+                    <div class="product-item">
+                        <img src="img/A770_bild.png" alt="Intel Arc A770 Asrock Phantom" class="product-img">
+                        <h3 class="product-name">Intel Arc A770 Asrock Phantom</h3>
+                        <span class="product-price">4 599 kr</span>
+                        <button class="btn-add-to-cart">Lägg i kundvagn</button>
+                    </div>
+                    <div class="product-item">
+                        <img src="img/B570_bild.png" alt="Intel Arc B570 Sparkle Guardian" class="product-img">
+                        <h3 class="product-name">Intel Arc B570 Sparkle Guardian</h3>
+                        <span class="product-price">4 399 kr</span>
+                        <button class="btn-add-to-cart">Lägg i kundvagn</button>
+                    </div>
+                </div>
+            </section>
+
+              <!-- PROCESSORER -->
+            <section id="cpu" class="products-section">
+                <h2 class="category-title">Processorer</h2>
+                <div class="products-grid">
+                    <div class="product-item">
+                        <img src="img/9950X3D_bild.png" alt="Ryzen 9 9950X3D" class="product-img">
+                        <h3 class="product-name">Ryzen 9 9950X3D</h3>
+                        <span class="product-price">6 699 kr</span>
+                        <button class="btn-add-to-cart">Lägg i kundvagn</button>
+                    </div>
+                    <div class="product-item">
+                        <img src="img/9850X3D_bild.png" alt="Ryzen 7 9850X3D" class="product-img">
+                        <h3 class="product-name">Ryzen 7 9850X3D</h3>
+                        <span class="product-price">4 499 kr</span>
+                        <button class="btn-add-to-cart">Lägg i kundvagn</button>
+                    </div>
+                    <div class="product-item">
+                        <img src="img/9850X3D_bild.png" alt="Ryzen 7 9800X3D" class="product-img">
+                        <h3 class="product-name">Ryzen 7 9800X3D</h3>
+                        <span class="product-price">4 099 kr</span>
+                        <button class="btn-add-to-cart">Lägg i kundvagn</button>
+                    </div>
+                    <div class="product-item">
+                        <img src="img/cpu_bild.png" alt="Ryzen 7 7800X3D" class="product-img">
+                        <h3 class="product-name">Ryzen 7 7800X3D</h3>
+                        <span class="product-price">3 499 kr</span>
+                        <button class="btn-add-to-cart">Lägg i kundvagn</button>
+                    </div>
+                    <div class="product-item">
+                        <img src="img/5800X3D_bild.png" alt="Ryzen 7 5800X3D" class="product-img">
+                        <h3 class="product-name">Ryzen 7 5800X3D</h3>
+                        <span class="product-price">3 899 kr</span>
+                        <button class="btn-add-to-cart">Lägg i kundvagn</button>
+                    </div>
+                    <div class="product-item">
+                        <img src="img/9600X_bild.png" alt="Ryzen 5 9600X" class="product-img">
+                        <h3 class="product-name">Ryzen 5 9600X</h3>
+                        <span class="product-price">1 999 kr</span>
+                        <button class="btn-add-to-cart">Lägg i kundvagn</button>
+                    </div>
+                    <div class="product-item">
+                        <img src="img/285K_bild.png" alt="Core Ultra 9 285K" class="product-img">
+                        <h3 class="product-name">Core Ultra 9 285K</h3>
+                        <span class="product-price">6 699 kr</span>
+                        <button class="btn-add-to-cart">Lägg i kundvagn</button>
+                    </div>
+                    <div class="product-item">
+                        <img src="img/270k_bild.png" alt="Core Ultra 7 270K Plus" class="product-img">
+                        <h3 class="product-name">Core Ultra 7 270K Plus</h3>
+                        <span class="product-price">3 999 kr</span>
+                        <button class="btn-add-to-cart">Lägg i kundvagn</button>
+                    </div>
+                    <div class="product-item">
+                        <img src="img/250k_bild.png" alt="Core Ultra 5 250K Plus" class="product-img">
+                        <h3 class="product-name">Core Ultra 5 250K Plus</h3>
+                        <span class="product-price">2 399 kr</span>
+                        <button class="btn-add-to-cart">Lägg i kundvagn</button>
+                    </div>
+                </div>
+            </section>
+
+              <!-- LAGRING & MINNE -->
+            <section id="ram" class="products-section">
+                <h2 class="category-title">Lagring & Minne</h2>
+                <div class="products-grid">
+                    <div class="product-item">
+                        <img src="img/DDR564GB_bild.png" alt="Corsair Dominator Titanium DDR5 64GB (2x32GB)" class="product-img">
+                        <h3 class="product-name">Corsair Dominator Titanium DDR5 64GB (2x32GB)</h3>
+                        <span class="product-price">20 399 kr</span>
+                        <button class="btn-add-to-cart">Lägg i kundvagn</button>
+                    </div>
+                    <div class="product-item">
+                        <img src="img/DDR532GB_bild.png" alt="G.Skill Trident Z5 Neo DDR5 32GB (2x16GB)" class="product-img">
+                        <h3 class="product-name">G.Skill Trident Z5 Neo DDR5 32GB (2x16GB)</h3>
+                        <span class="product-price">9 999 kr</span>
+                        <button class="btn-add-to-cart">Lägg i kundvagn</button>
+                    </div>
+                    <div class="product-item">
+                        <img src="img/ram_bild.png" alt="Corsair Vengeance DDR5 16GB (2x8GB)" class="product-img">
+                        <h3 class="product-name">Corsair Vengeance DDR5 16GB (2x8GB)</h3>
+                        <span class="product-price">6 699 kr</span>
+                        <button class="btn-add-to-cart">Lägg i kundvagn</button>
+                    </div>
+                    <div class="product-item">
+                        <img src="img/DDR464GB_bild.png" alt="Kingston FURY Beast DDR4 64GB (2x32GB)" class="product-img">
+                        <h3 class="product-name">Kingston FURY Beast DDR4 64GB (2x32GB)</h3>
+                        <span class="product-price">9 999 kr</span>
+                        <button class="btn-add-to-cart">Lägg i kundvagn</button>
+                    </div>
+                    <div class="product-item">
+                        <img src="img/DDR432GB_bild.png" alt="G.Skill Trident Z Neo DDR4 32GB (2x16GB)" class="product-img">
+                        <h3 class="product-name">G.Skill Trident Z Neo DDR4 32GB (2x16GB)</h3>
+                        <span class="product-price">3 799 kr</span>
+                        <button class="btn-add-to-cart">Lägg i kundvagn</button>
+                    </div>
+                    <div class="product-item">
+                        <img src="img/DDR416GB_bild.png" alt="Corsair Vengeance LPX DDR4 16GB (2x8GB)" class="product-img">
+                        <h3 class="product-name">Corsair Vengeance LPX DDR4 16GB (2x8GB)</h3>
+                        <span class="product-price">1 999 kr</span>
+                        <button class="btn-add-to-cart">Lägg i kundvagn</button>
+                    </div>
+                    <div class="product-item">
+                        <img src="img/2TB_bild.png" alt="Samsung 990 PRO 2TB NVMe M.2 SSD" class="product-img">
+                        <h3 class="product-name">Samsung 990 PRO 2TB NVMe M.2 SSD</h3>
+                        <span class="product-price">5 199 kr</span>
+                        <button class="btn-add-to-cart">Lägg i kundvagn</button>
+                    </div>
+                    <div class="product-item">
+                        <img src="img/1TB_bild.png" alt="WD Black SN850X 1TB NVMe M.2 SSD" class="product-img">
+                        <h3 class="product-name">WD Black SN850X 1TB NVMe M.2 SSD</h3>
+                        <span class="product-price">2 899 kr</span>
+                        <button class="btn-add-to-cart">Lägg i kundvagn</button>
+                    </div>
+                    <div class="product-item">
+                        <img src="img/500GB_bild.png" alt="WD Black SN7100 500GB NVMe M.2 SSD" class="product-img">
+                        <h3 class="product-name">WD Black SN7100 500GB NVMe M.2 SSD</h3>
+                        <span class="product-price">1 599 kr</span>
+                        <button class="btn-add-to-cart">Lägg i kundvagn</button>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- FOOTER -->
+        <footer class="footer-container">
+            <a href="documentation.html" class="footer-link">Dokumentation</a>
+            <p class="footer-copyright">© 2026 Nordic PC Parts</p>
+        </footer>
+
+        <!-- JAVASCRIPT FÖR BILDSPEL & KUNDVAGN -->
+        <script>
+            // KUNDVAGN-LOGIK
+            let cartCount = 0;
+            const cartBadge = document.getElementById("cart-count");
+
+            document.addEventListener("click", function(event) {
+                if (event.target.classList.contains("btn-add-to-cart")) {
+                    cartCount++;
+                    cartBadge.textContent = cartCount;
+                    event.target.style.backgroundColor = "#27ae60";
+                    setTimeout(() => {
+                        event.target.textContent = "Lägg i kundvagn";
+                        event.target.style.backgroundColor = "#e26d2d";
+                    }, 1000);
+                }
+            });
+
+            // BILDSPEL-LOGIK
+            const slides = [
+                { title: "RX 9060 XT Sapphire Nitro+", price: "8 999 kr", img: "img/gpu_bild.png" },
+                { title: "Ryzen 7 7800X3D", price: "3 499 kr", img: "img/cpu_bild.png" },
+                { title: "Corsair Vengeance DDR5 16GB (2x8GB)", price: "6 699 kr", img: "img/ram_bild.png" }
+            ];
+            let currentSlide = 0;
+
+            function changeSlide(direction) {
+                const slideElement = document.querySelector(".slide");
+
+                slideElement.classList.add("fade-out");
+
+                setTimeout(() => {
+                    currentSlide += direction;
+                    if (currentSlide >= slides.length) { currentSlide = 0; }
+                    if (currentSlide < 0) { currentSlide = slides.length - 1; }
+
+                    document.getElementById("slide-title").textContent = slides[currentSlide].title;
+                    document.getElementById('slide-price').textContent = slides[currentSlide].price;
+                    document.getElementById('slide-img').src = slides[currentSlide].img;
+
+                    slideElement.classList.remove("fade-out");
+                }, 400);
+            }
+
+            setInterval(() => {
+                changeSlide(1);
+            }, 4000);
+        </script>
+    </body>
+</html>

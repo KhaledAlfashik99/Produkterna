@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dokumentation - Nordic PC Parts</title>
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+    <!-- HEADER -->
+    <header class="header-container">
+        <div class="logo-box">
+            <img src="img/logo_bild.png" alt="Nordic PC Logo" class="logo-img">
+            <a href="index.html" class="logo-text"><span>Nordic PC</span></a>
+        </div>
+
+        <nav class="nav-bar">
+            <ul class="nav-list">
+                <li><a href="index.html">Hem</a></li>
+                <li class="dropdown">
+                    <a href="products.html" class="dropdown-trigger">Produkter ▾</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="products.html#gpu">Grafikkort</a></li>
+                        <li><a href="products.html#cpu">Processorer</a></li>
+                        <li><a href="products.html#ram">Lagring</a></li>
+                    </ul>
+                </li>
+                <li><a href="about.html">Om oss</a></li>
+                <li><a href="contacts.html">Kontakt</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="main-content">
+        <!-- TOPPBANNER -->
+        <section class="doc-hero">
+            <div class="hero-content">
+                <h1 class="hero-title">DOKUMENTATION</h1>
+                <p class="hero-subtitle">Projektstruktur, tekniska val, felsökning och lösningar för Nordic PC Parts</p>
+            </div>
+        </section>
+
+        <!-- DOKUMENTATIONSINNEHÅLL -->
+        <main class="doc-container">
+            <div class="doc-layout wrapper">
+                <!-- VÄNSTER KOLUMN -->
+                <div class="doc-left-col">
+                    <section class="doc-card item">
+                        <h2 class="doc-heading">1. Översikt &amp; Struktur</h2>
+                        <h3 class="doc-subheading">Projektstruktur &amp; Filer</h3>
+                        <ul class="doc-list">
+                            <li><strong>CSS/</strong> - Innehåller stilmall (<code>style.css</code>) för design och layout.</li>
+                            <li><strong>img/</strong> - Produktbilder, bakgrundsbilder och övriga bildresurser.</li>
+                            <li><strong>index.html</strong> - Startsida med hero-sektion och utvalda produkter.</li>
+                            <li><strong>products.html</strong> - Produktkatalog med 3x3-rutnät, bildspel och kundvagn.</li>
+                            <li><strong>about.html</strong> - Om oss med historia och kärnvärden.</li>
+                            <li><strong>contacts.html</strong> - Kontaktformulär och kundtjänstuppgifter.</li>
+                            <li><strong>documentation.html</strong> - Dokumentation (denna sida).</li>
+                        </ul>
+                    </section>
+
+                    <section class="doc-card item">
+                        <h2 class="doc-heading">2. Teknik &amp; Krav</h2>
+                        <ul class="doc-list">
+                            <li><strong>Semantisk HTML5 &amp; CSS3</strong> - Tydlig sidstruktur och Flexbox-layouter.</li>
+                            <li><strong>Responsiv design</strong> - Anpassad med <code>flex-wrap</code>, <code>gap</code> och flödesanpassning.</li>
+                            <li><strong>CSS-animationer &amp; transitions</strong> - Mjuka övergångar i hero, kort och bildspel.</li>
+                            <li><strong>JavaScript</strong> - Interaktivt bildspel (med automatisk växling), kundvagnsräknare och formulärbekräftelse.</li>
+                        </ul>
+                    </section>
+                </div>
+
+                <!-- HÖGER KOLUMN -->
+                <div class="doc-right-col">
+                    <section class="doc-card item">
+                        <h2 class="doc-heading">3. Felsökning, Orsak &amp; Lösning</h2>
+
+                        <div class="trouble-table-wrap">
+                            <table class="trouble-table">
+                                <thead>
+                                    <tr>
+                                        <th>Problem</th>
+                                        <th>Orsak</th>
+                                        <th>Lösning</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Hero-bildens sökväg &amp; positionering</td>
+                                        <td>Felaktig relativ sökväg från <code>CSS/</code>, centrering bakom text och lågupplöst/tung bildfil.</td>
+                                        <td>Uppdaterade sökvägen till <code>../img/</code>, justerade bakgrundsposition och använde skarp bild i lämpligt format.</td>
+                                    </tr>
+                                    <tr class="alt-row">
+                                        <td>3x3-rutnätets layout</td>
+                                        <td>Klassnamnet i HTML (<code>product-grid</code>) stämde inte med CSS (<code>.products-grid</code>), och ett skrivfel (<code>- {</code>) störde överst i CSS.</td>
+                                        <td>Rättade klassnamnet till <code>products-grid</code>, använde <code>* {</code> och byggde rutnätet med Flexbox (<code>flex-wrap</code> och <code>calc(33.333% - 20px)</code>).</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Bildspelets bilder, indexering &amp; pilar</td>
+                                        <td>Saknad <code>.png</code>-ändelse i JS-arrayen, <code>slides-length</code> istället för <code>slides.length</code>, samt pilar som låg för nära text/bild.</td>
+                                        <td>La till <code>.png</code>, rättade till <code>slides.length</code>, tog bort krockande <code>display: flex</code> på containern och ökade sidopadding samt <code>gap</code>.</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </section>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="footer-container">
+        <a href="documentation.html" class="footer-link active">Dokumentation</a>
+        <p class="footer-copyright">© 2026 Nordic PC Parts</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="sv">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewpoint" content="width=device-width, initial-scale=1.0">
+        <title>Kontakt - Nordic PC Parts</title>
+        <link rel="stylesheet" href="CSS\style.css">
+    </head>
+    <body>
+        <!-- HEADER -->
+        <header class="header-container">
+            <div class="logo-box">
+                <img src="img/logo_bild.png" alt="Nordic PC Logo" class="logo-img">
+                <a href="index.html" class="logo-text"><span>Nordic PC</span></a>
+            </div>
+
+            <nav class="nav-bar">
+                <ul class="nav-list">
+                    <li><a href="index.html">Hem</a></li>
+                    <li class="dropdown">
+                        <a href="products.html" class="dropdown-trigger">Produkter ▾</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="products.html#gpu">Grafikkort</a></li>
+                            <li><a href="products.html#cpu">Processorer</a></li>
+                            <li><a href="products.html#ram">Lagring</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="about.html">Om oss</a></li>
+                    <li><a href="contacts.html" class="active">Kontakt</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <div class="main-content">
+            <!-- TOPPBANNER -->
+             <section class="contact-hero">
+                <div class="hero-content">
+                    <h1 class="hero-title">KONTAKTA OSS</h1>
+                    <p class="hero-subtitle">Har du frågor om komponenter, beställningar eller support? Vi hjälper dig!</p>
+                </div>
+            </section>
+
+            <!-- KONTAKTSEKTION -->
+            <main class="contact-container">
+                <div class="contact-wrapper">
+                    <!-- VÄNSTER KOLUMN -->
+                    <section class="contact-box item">
+                        <h2 class="contact-heading">Skicka ett meddelande</h2>
+
+                        <form id="contact-form" class="contact-form">
+                            <div class="form-group">
+                                <label for="name">Namn</label>
+                                <input type="text" id="name" name="name" placeholder="Ditt namn" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">E-post</label>
+                                <input type="email" id="email" name="email" placeholder="namn@exempel.se" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="subject">Ämne</label>
+                                <input type="text" id="subject" name="subject" placeholder="T.ex. Fråga om grafikkort eller order" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message">Meddelande</label>
+                                <textarea id="message" name="message" rows="5" placeholder="Skriv ditt meddelande här..." required></textarea>
+                            </div>
+
+                            <button type="submit" class="btn-submit">[ Skicka meddelande ]</button>
+                            <p id="form-feedback" class="form-feedback" aria-live="polite"></p>
+                        </form>
+                    </section>
+
+                    <!-- HÖGER KOLUMN -->
+                    <aside class="contact-box item">
+                        <h2 class="contact-heading">Vår information</h2>
+
+                        <div class="info-card">
+                            <h3 class="info-title">Kundtjänst &amp; Support</h3>
+                            <ul class="info-list">
+                                <li><strong>E-post:</strong> support@nordicpc.se</li>
+                                <li><strong>Telefon:</strong> 031-123 45 67</li>
+                                <li><strong>Öppettider:</strong> Mån–Fre 09:00–17:00</li>
+                                <li><strong>Adress:</strong> Göteborg, Sverige</li>
+                            </ul>
+
+                            <div class="contact-media">
+                                <img src="img/contact_bild.png" alt="Nordic PC kundtjänst och kontor i Göteborg" class="contact-img">
+                            </div>
+                        </div>
+                    </aside>
+                </div>
+            </main>
+        </div>
+
+        <!-- FOOTER -->
+         <footer class="footer-container">
+            <a href="documentation.html" class="footer-link">Dokumentation</a>
+            <p class="footer-copyright">© 2026 Nordic PC Parts</p>
+        </footer>
+
+        <script>
+            const contactForm = document.getElementById("contact-form");
+            const formFeedback = document.getElementById("form-feedback");
+
+            contactForm.addEventListener("submit", function(event) {
+                event.preventDefault();
+                const userName = document.getElementById("name").value.trim();
+                formFeedback.textContent = `Tack ${userName || "för ditt meddelande"}! Ditt meddelande har registrerats.`;
+                formFeedback.style.color = "#1e7e34";
+                contactForm.reset();
+            });
+        </script>
+    </body>
+</html>
